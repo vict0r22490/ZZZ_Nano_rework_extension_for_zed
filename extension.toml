@@ -1,0 +1,20 @@
+id = "zzz-green-theme"
+name = "ZZZ Green Theme"
+version = "1.0.0"
+schema_version = 1
+description = "A minimalist color theme with Volt Green dark and Klein Blue light variants."
+authors = ["vic"]
+themes = ["themes/zzz-green.json"]
+icon_themes = []
+languages = []
+capabilities = []
+
+[lib]
+
+[grammars]
+
+[language_servers]
+
+[context_servers]
+
+[slash_commands]
