@@ -2,7 +2,7 @@
 ![screenshot1](assets/ZZZ_Nano_rework.png)
 ![screenshot1](assets/ZZZ_Nano_rework_blur.png)
 
-# <ZZZ Nano reworked theme>
+# ZZZ Nano reworked theme
 
 A rework of the **ZZZ Nano** theme for [Zed](https://zed.dev), featuring one color variant, and one blur variant.
 
