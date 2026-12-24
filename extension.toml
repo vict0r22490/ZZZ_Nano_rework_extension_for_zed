@@ -1,9 +1,9 @@
-id = "zzz-green-theme"
-name = "ZZZ Green Theme"
+id = "zzz-nano-theme-rework"
+name = "ZZZ Nano Theme (rework, with blur version)"
 version = "1.0.0"
 schema_version = 1
-description = "A minimalist color theme with Volt Green dark and Klein Blue light variants."
-authors = ["vic"]
+description = "A minimalist color theme with Volt Green dark and blur variant. This theme is unofficial rework of ZZZ Nano Theme by lizyoko9 (https://github.com/lizyoko9/zzz-nano-theme.git)"
+authors = ["author"]
 themes = ["themes/zzz-green.json"]
 icon_themes = []
 languages = []
